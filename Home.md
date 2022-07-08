@@ -1,6 +1,31 @@
 # About
 The `cc-template-pack` is a structured example of how a pack can be developed and maintained by the Cribl community, suitable for either publication or for private use.  It strives to provide flexible structure, as well as being opinionated about how to "best" leverage Stream's capabilities
 
+Consider the following as a broad structure for the flow through your pack:
+* There will be a Stream data source, configured outside of your pack.  This might be configured to use a preprocessing pipeline from your pack.
+* There will be a route configured outside of your pack sending that source through your pack's routing and defining the default destination.
+* The destination will be configured outside of your pack.  This might be configured to use a post-processing pipeline from your pack.
+* The pack will define a route and pipeline for each distinct data type to handle
+
+Outside the pack
+```
+    Source __inputId='inputtype:name'
+    Route Filter='__inputId.equals('inputtype:name') Pipeline='pack:yourpack' Output='outtype:name'
+```
+
+Inside the pack
+```
+    Route Filter='_raw.includes("pattern1") Pipeline='mangle_data1'
+    Route Filter='_raw.includes("pattern2") Pipeline='mangle_data2'
+    Route Filter='_raw.includes("pattern3") Pipeline='mangle_data3'
+    Route Filter='_raw.includes("pattern4") Pipeline='mangle_data4'
+
+    Pipeline mangle_data1-mangle_data4
+    Pipeline preproc_style1
+    Pipeline outproc_as_structured
+```
+
+
 ## Getting Started
 Follow the [Getting Started](Getting-Started) guide
 
