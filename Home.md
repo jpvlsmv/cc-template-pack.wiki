@@ -45,7 +45,7 @@ TODO: What to do to release your pack based on this
     * {lookup_name.json}
     * {lookupname.yml}
   * samples
-    * {sample_name.json}
+    * [{sample_name.json}](sample_name)
 * default
     * pack.yml
     * parsers.yml
