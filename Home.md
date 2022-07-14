@@ -37,4 +37,29 @@ TODO: How are cc-template updates done?
 TODO: What to do to release your pack based on this
 
 ## Individual files
-TODO: Reference page for each file, with docs about the various opinionated choices
+* README-newpack.md
+* package.json
+* LICENSE
+* data
+  * lookups
+    * {lookup_name.json}
+    * {lookupname.yml}
+  * samples
+    * {sample_name.json}
+* default
+    * pack.yml
+    * parsers.yml
+    * regexes.yml
+    * vars.yml
+    * samples.yml
+    * schemas.yml
+    * grok-patters
+      * {grok_name}
+    * pipelines
+      * route.yml
+        * {pipeline_name}
+          * conf.yml
+    * schemas
+      * {schema_name.json}
+    * functions
+      * {function_name}
