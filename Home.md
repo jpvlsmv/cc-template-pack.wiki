@@ -27,13 +27,20 @@ Inside the pack
 
 
 ## Getting Started
-Follow the [Getting Started](Getting-Started) guide
+Follow the [Getting Started](Getting-Started) guide or watch the demonstration video at https://youtu.be/FpkJrzedv_M
 
-## Walkthrough
-TODO: demonstrate the various parts of the pipeline
+Then, import your new pack into your worker group, make your changes and export the pack back into your repository.
 
 ## Workflow
-TODO: How are cc-template updates done?
+### How are cc-template updates done?
+When cc-template-pack improvements are ready for release, I will create a pull request to bring a set of them into
+the `main` branch.  I'll create a Release candidate based on that PR, and eventually a full Release after it is
+merged.  Depending on how github handles history that crosses repository imports, you might be able to do a
+`git remote add template https://github.com/jpvlsmv/cc-template-pack ; git merge template/main` to get all the coolest
+new features.
+
+TODO: test that
+
 TODO: What to do to release your pack based on this
 
 ## Individual files
