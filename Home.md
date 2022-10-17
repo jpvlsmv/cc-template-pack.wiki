@@ -31,13 +31,19 @@ Follow the [Getting Started](Getting-Started) guide or watch the demonstration v
 
 Then, import your new pack into your worker group, make your changes and export the pack back into your repository.
 
+## Features
+* Packs created with cc-template-pack can create a release .CRBL file, ready to submit to the Packs dispensary
+* Github actions are defined for common pack-management tasks, such as creating a release or pulling changes back
+from a deployed pack
+* Good ideas are packaged and where possible automated here
+
 ## Workflow
 ### How are cc-template updates done?
 When cc-template-pack improvements are ready for release, I will create a pull request to bring a set of them into
 the `main` branch.  I'll create a Release candidate based on that PR, and eventually a full Release after it is
-merged.  Depending on how github handles history that crosses repository imports, you might be able to do a
-`git remote add template https://github.com/jpvlsmv/cc-template-pack ; git merge template/main` to get all the coolest
-new features.
+merged.  If you have started your pack with the git history of cc-template-pack, you will be able to easily
+`git add remote template https://github.com/jpvlsmv/cc-template-pack ; git merge template/main` to bring in all the
+latest functionality without breaking your customized content.
 
 TODO: test that
 
